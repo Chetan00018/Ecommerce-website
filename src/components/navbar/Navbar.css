@@ -1,0 +1,171 @@
+.navbar{ 
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  box-shadow: 0 1px 3px -2px  black;
+}
+
+.nav_logo{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.navdropdown{
+  width: 40px;
+  display: none;
+  margin-top: 12px;
+  height: 40px;
+}
+.nav_logo p{
+  font-size: 35px;
+  font-weight: 600;
+  color: black;
+}
+.nav-menu{
+  /* text-decoration: none; */
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  list-style: none;
+  font-weight:500;
+  color: #626262;
+  gap: 40px;
+}
+
+.nav-menu li{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+}
+
+.nav-menu li:hover{
+  color: rgb(55, 55, 117);
+}
+
+.nav-menu hr{
+ border: none;
+ width: 70%;
+ height: 3px;
+ border-radius: 10px;
+ background: red;
+}
+
+.nav-login-cart{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.nav-login-cart button{
+  width: 130px;
+  outline: none;
+  border:  1px solid black;
+  height: 50px;
+  border-radius: 50px;
+  background: white;
+  color: #515151;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-login-cart button:active{
+  background: black;
+  color: white;
+}
+
+.nav-cart-count{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -55px;
+  margin-top: -54px;
+  margin-bottom: -24px;
+  height: 18px;
+  width: 18px;
+  font-size: 14px;
+  background: red;
+  border-radius: 15px;
+}
+
+@media (max-width: 1270px) {
+  .navbar{
+    padding: 10px 50px; 
+  }
+
+  .nav_logo img{
+    width: 30px;
+  }
+  .nav_logo p{
+    font-size: 25px;
+  }
+  .nav-menu{
+    gap: 26px;
+    font-size: 20px;
+  }
+  .nav-login-cart{
+    gap: 30px;
+  }
+  .nav-login-cart button{
+    width: 120px;
+    height: 45px;
+font-size: 18px;
+  }
+
+  .nav-cart-count{
+    margin-left: -40px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width:1030px) {
+  .navbar{
+    padding: 12px 30px;
+  }
+  .nav-menu{
+    gap: 25px;
+    font-size: 16px;
+  }
+  .nav-login-cart button{
+    width: 90px;
+    font-size: 15px;
+    height: 35px;
+  }
+  .nav-login-cart img{
+    width: 30px;
+  }
+
+  .nav-cart-count{
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width:800px) {
+  .navbar{
+    padding: 10px 0px;
+  }
+.navdropdown{
+  display: block;
+  rotate: -90deg;
+  transition: 0.5s;
+  margin-top: 5px;
+}
+  .nav-menu{
+    display: none;
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    justify-content: center;
+    top: 60px;
+  }
+  .nav-menu-visible{
+    display: flex;
+  }
+}

@@ -1,0 +1,60 @@
+.hero{
+  display: flex;
+  height: 100vh;
+  background-image: linear-gradient(to top, #fdcbf1 0%, #fdcbf1 1%, #e6dee9 100%);
+}
+ .hero-left{
+   flex: 1; 
+   display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 150px;
+  line-height: 1.1;
+  font-size: 30px;
+} 
+
+.hero-left h2{
+  color: #090909;
+  font-size: 26px;
+  font-weight: 600;
+}
+.hero-left p{
+  font-size: 70px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.hero-hand-icon{
+   display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.hero-hand-icon img{
+  width: 90px;
+}
+
+ .hero-latest-btn{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+height: 70px;
+width: 350px;
+margin-top: 15px; 
+ background: #ff4141;
+color: white;
+font-size: 23px; 
+ border-radius: 75px;
+ font-weight: 500;
+}   
+
+.hero-right{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-right img{
+  height: 90vh;
+}

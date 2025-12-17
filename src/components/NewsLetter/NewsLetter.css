@@ -1,0 +1,57 @@
+.newsletter{
+  width: 65%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 100px;
+  height: 45vh;
+  padding: 0 140px;
+  margin-bottom: 150px;
+  background: beige;
+  gap: 30px;
+}
+
+.newsletter h1{
+  color: #454545;
+  font-size: 50px;
+  font-weight: 600;
+}
+.newsletter p{
+  color: #454545;
+  font-size: 20px;
+
+}
+
+.newsletter div{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 680px;
+  border: 1px solid #e3e3e3;
+  border-radius: 85px;
+  background: white;
+  color: #616161;
+  height: 60px;
+  font-size: 16px;
+}
+.newsletter input{
+  width: 400px;
+  margin-left: 30px;
+  border: none;
+  outline: none;
+
+}
+
+.newsletter div button{
+  /* margin-right: 30px; */
+height: 60px;
+width: 170px;
+border-radius: 80px;
+border: none;
+cursor: pointer;
+background: black;
+color: white;
+font-size: 16px;
+}
